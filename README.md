@@ -61,7 +61,8 @@ Résultat attendu : le Worker reste dans l'état `ENQUEUED`.
 
 **Capture d'écran :**
 
-![Test 1](screenshots/test1-enqueued.png)
+<img width="962" height="766" alt="Chargeur débranché" src="https://github.com/user-attachments/assets/acba0859-2513-4f94-b14d-f9a86e1a13e4" />
+
 
 ### Test 2 – Chargeur branché
 
@@ -74,11 +75,13 @@ Résultat attendu :
 
 **Capture Background Task Inspector :**
 
-![Test 2](screenshots/test2-succeeded.png)
+<img width="952" height="712" alt="Chargeur branché" src="https://github.com/user-attachments/assets/2617dad8-02b6-4fb9-984f-a3d53a9679bd" />
+
 
 **Capture Logcat :**
 
-![Logcat](screenshots/test2-logcat.png)
+<img width="1917" height="1020" alt="logcat chargeur branche" src="https://github.com/user-attachments/assets/cf944100-7121-4acc-acb5-eddb1bb8c279" />
+
 
 Exemple de résultat : `25 fichiers supprimés`.
 
@@ -92,7 +95,8 @@ Résultat attendu :
 
 **Capture d'écran :**
 
-![Test 3](screenshots/test3-result.png)
+<img width="507" height="697" alt="SharedPreferences et onResume" src="https://github.com/user-attachments/assets/6ba5eefd-a18e-4440-afbe-ec11bf382d79" />
+
 
 ### Test 4 – Annulation du travail
 
@@ -102,20 +106,8 @@ Résultat attendu : le Background Task Inspector affiche `CANCELLED`.
 
 **Capture d'écran :**
 
-![Test 4](screenshots/test4-cancelled.png)
+<img width="907" height="695" alt="annuler" src="https://github.com/user-attachments/assets/471bf9e0-38fa-47a0-b132-19d9cdf6f3cd" />
 
-### Test 5 – Vérification des erreurs
-
-**Objectif :** vérifier que l'application fonctionne sans crash.
-
-Résultat attendu :
-- Aucun `FATAL EXCEPTION` dans Logcat.
-- L'application ne se ferme pas automatiquement.
-- Le Worker termine son travail correctement.
-
-**Capture d'écran :**
-
-![Test 5](screenshots/test5-no-crash.png)
 
 ## 7. Conclusion
 
